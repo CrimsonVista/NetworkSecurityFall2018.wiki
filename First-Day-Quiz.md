@@ -2,10 +2,10 @@ Welcome to Network Security! Just to make sure you're prepared to take this clas
 
 | Lab # |  Lab Name       | Points |
 | ----- | --------------- | ------ |
-| 1     | Hello TA        | 5      |
-| 2     | Pi              | 10     |
-| 3     | Hybrid          | 20     |
-| 4     | MonteHall       | 20     |
+| 1     | [Hello TA] (https://github.com/CrimsonVista/NetworkSecurityFall2018/wiki/Pi)        | 5      |
+| 2     | [Pi]              | 10     |
+| 3     | [Hybrid]          | 20     |
+| 4     | [MonteHall]       | 20     |
 | 5     | Hotplate        | 50     |
 | 6     | Pig Latin       | 100    |
 | 7     | Unique Words    | 100    |
