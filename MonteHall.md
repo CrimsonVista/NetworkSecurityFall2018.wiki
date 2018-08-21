@@ -1,0 +1,6 @@
+The Monty Hall Problem is a famous statistics problem proposed in a game show setting: 
+> Suppose you're on a game show, and you're given the choice of three doors: Behind one door is a car; behind the others, goats. you pick a door, say No. 1, and the host, who knows what's behind the doors, opens another door, say No. 3, which has a goat. He then says to you, 'Do you want to pick door No. 2?' Is it to your advantage to switch your choice?
+
+# Requirements
+
+Your program will simulate this game show and prove to us whether it is advantageous for us to switch from our original decision or to stick with our original door choice. In each iteration, your program will randomly pick a door to place a car. Then, your contestant will randomly choose a door, but does not open the door. The game show host will then reveal a door that has a goat behind it (if both remaining conceal goats, the host chooses one at random). Now, keep a counter and increment it if the contestant wins by switching to the third door and keep another counter and increment it if the contestant wins by sticking with their original choice. Run this iteration 1000 times, and print both values.
