@@ -5,14 +5,19 @@ In this assignment you will compute the steady state temperature distribution ov
 Given a 2D array of numbers (not necessarily integers) representing the temperature at a specific point of a hot piece of metal, calculate the temperature of the hot plate until no value changes more than 0.1 degrees. The way you will calculate how a cell should change is by taking the average of its 4 direct neighbors (North, East, South, West) rounded to two decimal values. Your program should return a 2D array of numbers.
 
 # Example
+
 Given:
 
-| 0.0 | 100.0 | 30.7 |
-| 10.5 | 45.0 | 50.3 |
-| 11.1 | 33.5 | 48.2 |
+--| col1  | col2  | col3 |
+--| --- | ---- | ---- |
+row1 | 0.0 | 100.0 | 30.7 |
+row2 | 10.5 | 45.0 | 50.3 |
+row3 | 11.1 | 33.5 | 48.2 |
 
 After 1 iteration:
 
-| 55.25 | 45.7 | 75.15 |
-| 18.7 | 48.575 | 41.3 |
-| 22 | 34.77 | 41.9 |
+--| col1  | col2  | col3 |
+--| --- | ---- | ---- |
+row1 | 55.25 | 45.7 | 75.15 |
+row2 | 18.7 | 48.575 | 41.3 |
+row3 | 22 | 34.77 | 41.9 |
