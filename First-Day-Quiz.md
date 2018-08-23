@@ -12,7 +12,7 @@ Then, you will add your previously and newly created repository as a remote to t
 
 Now the local files on your machine are tied to 2 repositories hosted on github: the class one and your personal one. You will receive updates as the class progresses via the class repository and you will submit assignments via your personal repository. If this is unclear, don't worry; we'll explain as the semester goes on.
 
-For today's quiz, once you have cloned the class repository, you will see the starter code that we have provided. Simply fill out program with your own solutions wherever it says "Your solution here." and when you are ready to submit, commit your changes and push them to your personal repository.
+For today's quiz, once you have cloned the class repository, you will see the starter code that we have provided. Simply fill out program with your own solutions wherever it says "Your solution here." and when you are ready to submit, commit your changes, and push them to your personal repository.
 
 `git add first_day_quiz/`
 
