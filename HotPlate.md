@@ -2,7 +2,7 @@
 In this assignment you will compute the steady state temperature distribution over a piece of metal. This steady state analysis solves a system of partial differential equations numerically and is used in solving many physics problems. Similar matrix algorithms are also used in analyzing airplane wing and automobile pressure distributions through fluid flow dynamics simulations.
 
 # Requirements
-Given a 2D array of numbers (not necessarily integers) representing the temperature at a specific point of a hot piece of metal, calculate the temperature of the hot plate until no value changes more than 0.1 degrees. The way you will calculate how a cell should change is by taking the average of its 4 direct neighbors (North, East, South, West) rounded to two decimal values. Your program should return a 2D array of numbers.
+Given a 2D array of numbers (not necessarily integers) representing the temperature at a specific point of a hot piece of metal, calculate the temperature of the hot plate until no value changes more than 0.1 degrees. The way you will calculate how a cell should change is by taking the average of its 4 direct neighbors (North, East, South, West) rounded to two decimal values. Assume the values beyond the edges are 0. Your program should return a 2D array of numbers.
 
 # Example
 
