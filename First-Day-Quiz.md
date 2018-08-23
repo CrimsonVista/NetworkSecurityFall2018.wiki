@@ -1,5 +1,7 @@
 Welcome to Network Security! Just to make sure you're prepared to take this class, we ask that you complete the following programming tasks. In order to get our approval, you must acquire 50 points; otherwise, we ask that you reconsider taking this class OR come up with a plan on how you plan to be catch up to your peers.
 
+There is starter code provided for each lab. You will fill out the starter code wherever it says `Your solution here.` We have also provided some simple test cases within each function. If you are unfamiliar with python's doctest module, you can read about it [here](https://docs.python.org/3.6/library/doctest.html). You can run simple tests on your solutions via `python -m doctest file.py`.
+
 | Lab # |  Lab Name       | Points |
 | ----- | --------------- | ------ |
 | 1     | [Hello TA](https://github.com/CrimsonVista/NetworkSecurityFall2018/wiki/Hello-TA)        | 5      |
