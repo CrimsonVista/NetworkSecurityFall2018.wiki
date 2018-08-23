@@ -49,4 +49,4 @@ Some may find it a little juvenile but in a very simple way we have modeled some
 
 # Requirements
 
-Write a program that reads in the words in a string and generates a table like the one shown above. You must use a python dictionary for this table. Once you have the table, use it to generate 100 words of text “like” the text you read in. For the seed string, use a random word.
+Write a program that reads in the words in a string and generates a table like the one shown above. You must use a python dictionary for this table. Once you have the table, use it to generate 100 words of text “like” the text you read in. For the seed string, use a random word that is capitalized.
