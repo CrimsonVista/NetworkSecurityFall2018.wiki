@@ -1,4 +1,4 @@
 # Requirements
 The value of π can be computed according to the following formula: ![π/4 = 1 - 1/3 + 1/5 - 1/7 + 1/9 - ...](https://latex.codecogs.com/png.latex?\frac{\pi}{4}&space;=&space;1&space;-&space;\frac{1}{3}&space;&plus;&space;\frac{1}{5}&space;-&space;\frac{1}{7}&space;&plus;&space;\frac{1}{9}&space;-&space;...)
 
-Write a Python program to compute π. Because the formula is an infinite series, you wont be able to compute π exactly. Compute it with enough terms to arrive at the value 3.19419. (This is an estimated value, reached at 19 terms). You don't need to use a loop, but just add in as many terms as you need by making the expression longer. You may need to modify and run your program several times until you get the correct answer.
+Write a Python program to compute π. Because the formula is an infinite series, you wont be able to compute π exactly. Compute it with enough terms to arrive at the value 3.19419. You don't need to use a loop, but just add in as many terms as you need by making the expression longer. You may need to modify and run your program several times until you get the correct answer.
