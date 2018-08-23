@@ -10,6 +10,5 @@ customer Kevin
 checking myaccount 100.00
 
 bond mybond1 1997 100 0.07
+
 bond mybond2 2010 200 0.01
-irabond myirabond1 1997 100 0.06
-end
