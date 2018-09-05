@@ -3,6 +3,10 @@ This programming exam is to test your ability to write python networking program
 
 ## Instructions.
 
+Seth: sethjn@cs.jhu.edu; github: @sethnielson  
+Steven: stevencheng@jhu.edu; github: @chengsteven  
+Chanakya: cgaur1@jhu.edu; github: @cgaur1  
+
 **FIRST**, please set up a github repository for this course and send the staff (me and the two TA's) a link. This repository will be used throughout the semester. The free version won't let you invite us to private repositories, but for this test, you do not need to keep your project private. However, for subsequent labs, you will need private repos so you should get setup with a development pack.
 
 https://help.github.com/articles/applying-for-a-student-developer-pack/
