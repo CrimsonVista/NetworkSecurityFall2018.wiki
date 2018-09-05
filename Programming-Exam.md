@@ -25,7 +25,7 @@ You may use either python2 or python3 for this test. You must put either `#!/usr
 
 **FOURTH**, optionally, if you finish early, you can ask for a visual check-off. Raise your hand and either I or a CA will review your work, observe it running, and give you a score. Otherwise, we will grade your work out of github after class.
 
-**NOTE** For all programs below, if the client sends "__EXIT__" to the server, the server shuts down. The client will always shut down after receiving a response.
+**NOTE** For all programs below, if the client sends "\_\_EXIT\_\_" to the server, the server shuts down. The client will always shut down after receiving a response.
 
 ### Program 1. A simple Echo Server
 Points: 15
@@ -42,7 +42,7 @@ Server requirements:
   * ip address : port
   * data
 * The first message received must be saved in echo_message_1.txt, then echo_message_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 Client requirements:
 * filename: pytest_echoclient.py
@@ -54,7 +54,7 @@ Client requirements:
   * timestamp
   * echoed data
 * the first message received must be saved in echo_response_1.txt, then echo_response_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 ### Program 2: Magic 8 Ball
 Points: 35
@@ -85,7 +85,7 @@ Server requirements:
   * question
   * answer
 * the first message received must be saved in 8ball_message_1.txt, then 8ball_message_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 Client requirements:
 * filename: pytest_8ballclient.py
@@ -122,7 +122,7 @@ Server requirements:
   * command
   * balance
 * the first message received must be saved in 8ball_message_1.txt, then 8ball_message_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 Client requirements:
 * filename: pytest_bankclient.py
@@ -152,7 +152,7 @@ Server requirements:
   * math problem, with each element of the expression space separated as above
   * result
 * The first math problem received must be saved in calc_message_1.txt, then calc_message_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 Client requirements:
 * filename: pytest_calcclient.py
@@ -184,7 +184,7 @@ Server requirements:
   * P
   * C
 * The first file must be saved as security_message_1.txt, then security_message_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 Client requirements:
 * filename: pytest_simplesecclient.py
@@ -218,7 +218,7 @@ Server requirements:
   * requested file
   * response code
 * The first file must be saved as web_message_1.txt, then web_message_2.txt, and so forth
-* Close the connection after receiving the __EXIT__ request, and exit
+* Close the connection after receiving the \_\_EXIT\_\_ request, and exit
 
 Client requirements:
 * filename: pytest_simplewebclient.py
