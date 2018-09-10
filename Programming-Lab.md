@@ -18,4 +18,4 @@ You must make sure we have your git repo. We only have about twenty.
 This lab REQUIRES python 3 and the asyncio library (https://docs.python.org/3/library/asyncio.html). 
 
 ## Requirement 3: Learn how to adhere to a requirements
-You must implement the programs from the (Programming Test)[programming-test] according to the listed requirements. We will be testing the code with automated scripts. 
+You must implement the programs from the [Programming Test](Programming-Exam) according to the listed requirements. We will be testing the code with automated scripts. 
