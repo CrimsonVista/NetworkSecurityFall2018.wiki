@@ -27,6 +27,8 @@ You may use either python2 or python3 for this test. You must put either `#!/usr
 
 **NOTE** For all programs below, if the client sends "\_\_EXIT\_\_" to the server, the server shuts down. The client will always shut down after receiving a response.
 
+**NOTE** Do NOT use absolute paths. Use relative paths only. My computer will not be able to understand your absolute paths during grading. Save your txt files to the same directory in which your python scripts are stored.
+
 ### Program 1. A simple Echo Server
 Points: 15
 
