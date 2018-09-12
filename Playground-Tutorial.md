@@ -6,8 +6,8 @@ You will need python3 and the venv module. On Debian-like systems, you may need 
 
 Once you have these packages, setup a virtual environment for python and playground:
 
-`mkdir _some-directory`
-`python3 -m venv _some-directory_`
+`mkdir _some-directory
+python3 -m venv _some-directory_`
 
 What this does is copy python and the python libraries into the created directory. You can now install packages (such as Playground) without polluting your global namespace.
 
