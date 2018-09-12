@@ -5,4 +5,4 @@
 * [Programming Mini-Lab](Programming-Lab)
 
 ## Important Links
-* [The Book][https://www.cl.cam.ac.uk/~rja14/book.html]
+* [The Book](https://www.cl.cam.ac.uk/~rja14/book.html)
