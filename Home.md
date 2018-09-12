@@ -6,3 +6,4 @@
 
 ## Important Links
 * [The Book](https://www.cl.cam.ac.uk/~rja14/book.html)
+* [Playground Repo](https://github.com/CrimsonVista/Playground3)
