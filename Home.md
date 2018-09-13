@@ -3,6 +3,7 @@
 ## Assignments
 * [Programming Test](Programming-Exam)
 * [Programming Mini-Lab](Programming-Lab)
+* [Select an Official Relaible PRFC](Select-Reliable-PRFC)
 
 ## Documentation
 * [Playground Tutorial](Playground-Tutorial)
