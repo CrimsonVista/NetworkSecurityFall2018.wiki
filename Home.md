@@ -1,6 +1,7 @@
 # JHU Network Security Fall 2018
 
 ## Assignments
+* [Reading Assignments](Reading-Assignments)
 * [Programming Test](Programming-Exam)
 * [Programming Mini-Lab](Programming-Lab)
 * [Select an Official Relaible PRFC](Select-Reliable-PRFC)
