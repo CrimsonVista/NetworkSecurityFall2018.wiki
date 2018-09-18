@@ -1,0 +1,1 @@
+The write-up for this assignment is included in the repo under labs. Additional information may be posted here as necessary to suplement.
