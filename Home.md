@@ -4,7 +4,9 @@
 * [Reading Assignments](Reading-Assignments)
 * [Programming Test](Programming-Exam)
 * [Programming Mini-Lab](Programming-Lab)
+* [Lab 1 PRFC](Lab1-PRFC)
 * [Select an Official Relaible PRFC](Select-Reliable-PRFC)
+* [Lab 1](Lab1)
 
 ## Documentation
 * [Playground Tutorial](Playground-Tutorial)
