@@ -7,6 +7,7 @@
 * [Lab 1 PRFC](Lab1-PRFC)
 * [Select an Official Relaible PRFC](Select-Reliable-PRFC)
 * [Lab 1](Lab1)
+* [PETF](PETF)
 
 ## Documentation
 * [Playground Tutorial](Playground-Tutorial)
