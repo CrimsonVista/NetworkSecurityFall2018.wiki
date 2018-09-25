@@ -27,3 +27,6 @@ For READ (and SKIM) items in the Syllabus that are not found in Ross Anderson, w
 * [RFC-8200](https://tools.ietf.org/html/rfc8200)
 * [Concepts of Information Security from NAP](https://www.nap.edu/read/1581/chapter/4)
 * [NIST 800-12](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-12r1.pdf)
+* [Securing Layer 2 in Local Area Networks](https://www.researchgate.net/profile/Hans-Peter_Huth/publication/221056734_Securing_Layer_2_in_Local_Area_Networks/links/0912f507c16ce313ce000000.pdf)
+* [Overview of Attacks on TCP/IP](https://pdfs.semanticscholar.org/f95f/ca3121cce8b616d1aa9df92e6e120747a353.pdf)
+* [IPv6 Security](https://www.usenix.org/system/files/conference/woot14/woot14-ullrich.pdf)
