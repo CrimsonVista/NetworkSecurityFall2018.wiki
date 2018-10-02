@@ -4,6 +4,11 @@
 
 You can setup a switch that has some errors by creating an "unreliable_switch" in your playground networking.
 
+`test`
+
+`test
+test`
+
 `
 pnetworking add bad_sw1 unreliable_switch local 8888
 
