@@ -4,39 +4,28 @@
 
 You can setup a switch that has some errors by creating an "unreliable_switch" in your playground networking.
 
-`pnetworking add bad_sw1 unreliable_switch local 8888
-
-pnetworking enable bad_sw1
-
-pnetworking disable eth0
-
-pnetworking config eth0 connect bad_sw1
-
-pnetworking enable eth0
-
-pnetworking query bad_sw1 get-error-rate
-`
+    pnetworking add bad_sw1 unreliable_switch local 8888
+    pnetworking enable bad_sw1
+    pnetworking disable eth0
+    pnetworking config eth0 connect bad_sw1
+    pnetworking enable eth0
+    pnetworking query bad_sw1 get-error-rate
 
 Please note, there is an error in the pnetworking code right now where it won't show you the unreliable switch's address and port in the pnetworking status output. However, you will see that your vnic reports being connected to the correct location. So you should be able to verify that you set it up correctly.
 
 Also note the new utility "query". This allows you to query certain devices (and configure them) while they're up and running. The "config" utility, by contrast, only allows changes while the device is inactive. The query here returns the current error rate of the unreliable switch. By default, it should report:
 
-`
-Response: Errors per Bytes = (1, 102400)
-`
+    Response: Errors per Bytes = (1, 102400)
 
 You can also send the query "verbs" to interrogate a device to find out what real-time queries and configurations it supports.
 
-`
-pnetworking query bad_sw1 verbs
+    pnetworking query bad_sw1 verbs
         Response: verbs, all-log-levels, get-log-level, set-log-level, get-error-rate, set-error-rate, get-delay-rate, set-delay-rate
-`
+
 
 You can set the error rate using the "set-error-rate" query verb like so:
 
-`
-pnetworking query bad_sw1 set-error-rate 2 102400
-`
+    pnetworking query bad_sw1 set-error-rate 2 102400
 
 This will set the error rate to 2 bytes in 102400. 
 
@@ -54,16 +43,12 @@ The utility takes three important arguments.
 
 In actual practice, if you're just testing your own protocol, you pass the same protocol to both "--testing-stack" and "--reference-stack" and "client" or "server" doesn't matter. Suppose you call your stack "ripp"
 
-`
-python ThroughputTester.py server --testing-stack=ripp --reference-stack=ripp
-`
+    python ThroughputTester.py server --testing-stack=ripp --reference-stack=ripp
 
 On the other hand, if you wanted to test interoperability with a friend, you could have them send you their module (just dot pyc files in order to prevent code sharing), and you could test each other. Name one stack ripp_me, and ripp_friend and then test in both directions
 
-`
-python ThroughputTester.py client --testing-stack=ripp_friend --reference-stack=ripp_me
-python ThroughputTester.py server --testing-stack=ripp_friend --reference-stack=ripp_me
-`
+    python ThroughputTester.py client --testing-stack=ripp_friend --reference-stack=ripp_me
+    python ThroughputTester.py server --testing-stack=ripp_friend --reference-stack=ripp_me
 
 Testing both ways is important because your protocol should do the SYN in one set of tests and your colleague's protocol should do the SYN in others.
 
