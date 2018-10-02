@@ -6,10 +6,15 @@ You can setup a switch that has some errors by creating an "unreliable_switch" i
 
 `
 pnetworking add bad_sw1 unreliable_switch local 8888
+
 pnetworking enable bad_sw1
+
 pnetworking disable eth0
+
 pnetworking config eth0 connect bad_sw1
+
 pnetworking enable eth0
+
 pnetworking query bad_sw1 get-error-rate
 `
 
