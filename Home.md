@@ -12,6 +12,7 @@
 ## Documentation
 * [Playground Tutorial](Playground-Tutorial)
 * [Lab1 Hints](Lab1-Hints)
+* [Class Server](Class-Server)
 
 ## Important Links
 * [The Book](https://www.cl.cam.ac.uk/~rja14/book.html)
