@@ -10,6 +10,7 @@
 * [PETF](PETF)
 
 ## Documentation
+* [Getting Started in this Class](Getting-Started)
 * [Playground Tutorial](Playground-Tutorial)
 * [Lab1 Hints](Lab1-Hints)
 * [Class Server](Class-Server)
